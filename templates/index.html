@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ganados</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Venta de Ganados Vacunos</h1>
+    <div class="lotes">
+        {% for lote in lotes %}
+        <div class="card">
+            <img src="{{ lote.imagen }}" alt="{{ lote.tipo }}">
+            <h2>{{ lote.tipo }}</h2>
+            <p>{{ lote.detalle }}</p>
+            <p>Cantidad: {{ lote.cantidad }}</p>
+            <p>Precio: ${{ lote.precio }}</p>
+        </div>
+        {% endfor %}
+    </div>
+    <a href="/contact">Pedir más información</a>
+</body>
+</html>

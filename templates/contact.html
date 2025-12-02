@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contacto</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Formulario de Contacto</h1>
+    <form method="POST">
+        <label>Nombre y Apellido:</label>
+        <input type="text" name="nombre" required>
+
+        <label>Correo:</label>
+        <input type="email" name="correo" required>
+
+        <label>Cel:</label>
+        <input type="text" name="cel" required>
+
+        <label>Horario para llamar:</label>
+        <input type="text" name="horario">
+
+        <label>Tipo de ganado:</label>
+        <select name="tipo">
+            <option>Ternero/a</option>
+            <option>Novillito</option>
+            <option>Novillo</option>
+            <option>Vaquillona</option>
+            <option>Vaca</option>
+            <option>Toro</option>
+        </select>
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

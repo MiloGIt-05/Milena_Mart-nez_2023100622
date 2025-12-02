@@ -1,0 +1,109 @@
+/* Estilo general */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #1a1a1a;   /* fondo oscuro */
+    color: #e8f5e9;              /* texto verde muy claro */
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado */
+h1 {
+    background-color: #2e7d32;   /* verde intenso */
+    color: #ffffff;
+    padding: 20px;
+    margin: 0;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Contenedor de lotes */
+.lotes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Tarjetas de cada lote */
+.card {
+    background-color: #2c2c2c;   /* gris oscuro pastel */
+    border: 1px solid #4caf50;   /* borde verde */
+    border-radius: 8px;
+    margin: 15px;
+    padding: 15px;
+    width: 220px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    border-color: #81c784;       /* verde pastel al pasar el mouse */
+}
+
+/* Imagen dentro de la tarjeta */
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* Botón de contacto */
+a {
+    display: inline-block;
+    margin: 20px;
+    padding: 12px 20px;
+    background-color: #4caf50;   /* verde principal */
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+a:hover {
+    background-color: #81c784;   /* verde pastel */
+}
+
+/* Formulario */
+form {
+    background-color: #2c2c2c;
+    padding: 20px;
+    margin: 30px auto;
+    width: 350px;
+    border-radius: 8px;
+    border: 1px solid #4caf50;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+    color: #ffffff;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    border: 1px solid #81c784;
+    background-color: #1a1a1a;
+    color: #e8f5e9;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4caf50;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #81c784;
+}
